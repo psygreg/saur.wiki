@@ -2,6 +2,8 @@
 
 **saur package-name**
 
+### FLAGS:
+
 -r    Remove specified package
 
 -h    Display this message
